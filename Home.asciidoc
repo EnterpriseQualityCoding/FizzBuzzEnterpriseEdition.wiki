@@ -1,1 +1,2 @@
-Welcome to the FizzBuzzEnterpriseEdition wiki!
+# FizzBuzzEnterpriseEdition
+A highly extensible FizzBuzz calculator for use in enterprise architecture.
