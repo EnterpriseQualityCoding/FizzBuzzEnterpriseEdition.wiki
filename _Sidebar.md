@@ -1,1 +1,1 @@
-This sidebar shall be enforced.
+Viewing this sidebar requires a FizzBuzzEnterprise license key. Please contact your software rep with your purchase order number to view this sidebar content.
