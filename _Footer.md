@@ -1,1 +1,0 @@
-(C) Copyright 20231 FBEE Foundation Incorporated, a subsidiary of EQC Inc., an Enterprise corporation. All rights, lefts, ups, and downs reserved. Duplication strictly enforced or will be dedicated to the full extents of all legal ramifications necessary and possible, not to mention entitled.
